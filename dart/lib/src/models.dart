@@ -269,28 +269,28 @@ class SecfilingsDataAnalytics {
 }
 
 class SecfilingsDataAnalyticsFormcounts {
-  num? 4;
-  num? 144;
-  num? 8-K;
-  num? 424B2;
-  num? 10-Q;
+  num? n4;
+  num? n144;
+  num? n8K;
+  num? n424B2;
+  num? n10Q;
   num? PX14A6G;
 
   SecfilingsDataAnalyticsFormcounts({
-    this.4,
-    this.144,
-    this.8-K,
-    this.424B2,
-    this.10-Q,
+    this.n4,
+    this.n144,
+    this.n8K,
+    this.n424B2,
+    this.n10Q,
     this.PX14A6G,
   });
 
   factory SecfilingsDataAnalyticsFormcounts.fromJson(Map<String, dynamic> json) => SecfilingsDataAnalyticsFormcounts(
-      4: json['4'],
-      144: json['144'],
-      8-K: json['8-K'],
-      424B2: json['424B2'],
-      10-Q: json['10-Q'],
+      n4: json['4'],
+      n144: json['144'],
+      n8K: json['8-K'],
+      n424B2: json['424B2'],
+      n10Q: json['10-Q'],
       PX14A6G: json['PX14A6G'],
     );
 }

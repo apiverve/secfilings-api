@@ -1,6 +1,6 @@
 name: apiverve_secfilings
 description: "SEC Filings returns the recent EDGAR filing history for a US public company by ticker - 10-K annual reports, 10-Q quarterlies, 8-K current reports, Form 4 insider filings, S-1 registrations and more - each with its filing date, form type and a direct link to the document, plus derived filing-activity analytics calculated for you."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/secfilings?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/secfilings-api/tree/main/dart
 
