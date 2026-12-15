@@ -30,7 +30,7 @@ class secfilingsWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/secfilings';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"ticker":{"type":"string","required":true,"minLength":1,"maxLength":6},"form":{"type":"string","required":false},"limit":{"type":"integer","required":false,"min":1,"max":50}};
+        this.validationRules = {"ticker":{"type":"string","required":true,"minLength":1,"maxLength":20},"form":{"type":"string","required":false},"limit":{"type":"integer","required":false,"min":1,"max":50}};
     }
 
     /**
